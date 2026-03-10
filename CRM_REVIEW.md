@@ -204,3 +204,8 @@ This is not a tutorial clone. You understood the domain problem, designed a real
 with proper foreign keys, made deliberate architectural decisions, and delivered a working
 demonstrable system. Apply the Section 3 and 4 improvements before submission and this
 becomes an excellent submission, not just a good one.
+
+To run backend locally:
+
+cd backend
+python app.py
